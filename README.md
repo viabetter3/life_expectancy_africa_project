@@ -2,7 +2,7 @@
 
 ## Project overview
 
-This project predicts **life expectancy in African countries** using selected public health indicators from the World Bank Indicators API. The project follows a Kujenga-style data science workflow: problem definition, data collection, data cleaning, exploratory analysis, mathematical explanation, model training, evaluation, visualization, and interpretation.
+This project predicts **life expectancy in African countries** using selected public health indicators from the World Bank Indicators API. The project follows a data science workflow: problem definition, data collection, data cleaning, exploratory analysis, mathematical explanation, model training, evaluation, visualization, and interpretation.
 
 ## Research question
 
