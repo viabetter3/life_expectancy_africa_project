@@ -139,7 +139,6 @@ This repository contains:
 ## Author
 
 **NYIRIMANA Jean Marie Vianney**  
-Rwanda
 
 ## Notes
 
